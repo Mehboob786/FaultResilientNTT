@@ -1,0 +1,3 @@
+impl,mode,iterations,seconds_per_call
+python,baseline,2000,0.000748755
+python,checksum_recompute,2000,0.001577406

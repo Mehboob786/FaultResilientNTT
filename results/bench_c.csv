@@ -1,0 +1,3 @@
+impl,mode,iterations,seconds_per_call
+c,baseline,20000,0.000001488
+c,checksum_recompute,20000,0.000003337
